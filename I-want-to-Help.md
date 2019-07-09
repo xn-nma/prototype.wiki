@@ -1,5 +1,13 @@
 Vaguely defined areas where we need help and some example tasks are below. Please contact @daurnimator for more information!
 
+  - [Routing](#routing)
+  - [Cryptography](#cryptography)
+  - [Message Structure](#message-structure)
+  - [Link Layer transmission](#link-layer-transmission)
+  - [GUI Design](#gui-design)
+  - [GUI Implementation](#gui-implementation)
+  - [Audio](#Audio)
+
 ## Routing
 
   - Deciding which messages to relay
@@ -28,7 +36,7 @@ Vaguely defined areas where we need help and some example tasks are below. Pleas
   - create baseline chat GUIs that make the more unique properties ȱ present to the user
   - mock out device enrolment flow for mobile apps
 
-## GUI imptlementation
+## GUI Implementation
 
 This one is wide open at this point: just pick a platform you like/know (terminal UI? iOS? Android? mobile web? desktop web?) and get started
 

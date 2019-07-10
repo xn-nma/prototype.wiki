@@ -1,4 +1,4 @@
-Vaguely defined areas where we need help and some example tasks are below. Please contact @daurnimator for more information!
+Vaguely defined areas where we need help and some example tasks are below. Please contact [**@daurnimator**](https://github.com/daurnimator) for more information!
 
   - [Routing](#routing)
   - [Cryptography](#cryptography)
